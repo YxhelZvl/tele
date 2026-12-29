@@ -1,0 +1,27 @@
+{
+  "id": "telelatino-live",
+  "name": "TeleLatino TV",
+  "version": "0.1.0",
+  "apiVersion": 19,
+  "entry": "plugin.js",
+  "icon": "icon.png",
+  "author": "YxhelZvl",
+  "hosts": [
+    "shops-had-vitamins-evans.trycloudflare.com"
+  ],
+  "capabilities": [
+    "search",
+    "resolve",
+    "channels",
+    "screen"
+  ],
+  "screen": {
+    "label": "TeleLatino",
+    "icon": "tv",
+    "menuOpens": "screen",
+    "opensFrom": [
+      "menu"
+    ]
+  },
+  "description": "TeleLatino: TV en vivo (canales y guía)."
+}
