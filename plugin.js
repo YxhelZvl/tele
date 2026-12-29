@@ -1,7 +1,7 @@
 // TeleLatino (solo TV en vivo) para Kino.
 // Habla exclusivamente con telelatino-server, que firma y proxyfica el HLS.
 
-const URL_BASE = "https://shops-had-vitamins-evans.trycloudflare.com";
+const URL_BASE = "https://fix-occasionally-writings-autos.trycloudflare.com";
 
 function baseUrl() {
   return URL_BASE.replace(/\/+$/, "");
